@@ -1,38 +1,219 @@
-.App {
+/* frontend/src/App.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+nav a { margin-right: 10px; }
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  color: #333;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+button {
+  background: linear-gradient(90deg,#667eea,#764ba2);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+table { border-collapse: collapse; width: 100%; }
+table th, table td { padding: 8px; text-align: left; border-bottom: 1px solid #eee; }
+table th { background: #f7f7f7; }
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button.btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.btn:hover {
+  opacity: 0.9;
+}
+.error {
+  color: red;
+  margin-top: 10px;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Centered page with gradient */
+.auth-page {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card styling */
+.auth-card {
+  background: white;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 360px;
+  text-align: center;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.auth-card input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 6px rgba(102, 126, 234, 0.6);
+  outline: none;
+}
+
+/* Button */
+.auth-card .btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  border: none;
   color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.auth-card .btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
+/* Dashboard */
+.dashboard-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.dashboard-card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.dashboard-card h1 {
+  font-size: 2rem;
+  color: #185a9d;
+  margin-bottom: 15px;
+}
+
+.dashboard-card p {
+  margin-bottom: 25px;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.dashboard-actions .btn {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.dashboard-actions .btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+.dashboard-actions .logout-btn {
+  background: linear-gradient(90deg, #ff5858, #f09819);
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-actions .logout-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
